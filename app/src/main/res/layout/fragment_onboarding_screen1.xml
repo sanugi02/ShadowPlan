@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="30dp">
+
+        <!-- Logo container (now real FrameLayout) -->
+        <FrameLayout
+            android:id="@+id/onboardingLogoContainer1"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="20dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <ImageView
+                android:id="@+id/logoImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/shadowplan_logo"
+                android:contentDescription="@string/app_name" />
+
+            <!-- Optional decorations inside the FrameLayout -->
+
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="5dp"
+                android:layout_gravity="end|top"
+                android:text="✦"
+                android:textColor="@color/onboarding_accent_cyan"
+                android:textSize="16sp"
+                android:alpha="0.8" />
+        </FrameLayout>
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/onboardingTitleText1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Meet Your Shadow \nTasks"
+            android:textAlignment="center"
+            android:textSize="28sp"
+            android:textColor="@color/onboarding_text_primary"
+            android:fontFamily="sans-serif-medium"
+            app:layout_constraintTop_toBottomOf="@id/onboardingLogoContainer1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/onboardingSubtitleText1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="40dp"
+            android:text="  Tasks start as mysterious shadows. Your \n  progress reveals what's hiding inside!"
+            android:textAlignment="center"
+            android:textSize="16sp"
+            android:textColor="@color/onboarding_text_secondary"
+            android:lineSpacingExtra="4dp"
+            app:layout_constraintTop_toBottomOf="@id/onboardingTitleText1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Task Demo Container -->
+        <LinearLayout
+            android:id="@+id/onboardingTaskDemoContainer1"
+            android:layout_width="322dp"
+            android:layout_height="388dp"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/onboardingSubtitleText1">
+
+            <!-- Task 1 - Fully Shadowed -->
+            <LinearLayout
+                android:id="@+id/onboardingTaskItem1"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:layout_marginTop="25dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/onboarding_task_card_bg"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <FrameLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="16dp">
+
+                    <TextView
+                        android:id="@+id/onboardingEmoji1"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:text="📚"
+                        android:textSize="32sp" />
+
+                    <View
+                        android:id="@+id/onboardingShadow1"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@color/onboarding_shadow_overlay"
+                        android:clickable="true" />
+                </FrameLayout>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="Read chapter 5"
+                    android:textColor="@color/onboarding_text_primary"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <!-- Task 2 - Half Revealed -->
+            <LinearLayout
+                android:id="@+id/onboardingTaskItem2"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/onboarding_task_card_bg"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <FrameLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="16dp">
+
+                    <TextView
+                        android:id="@+id/onboardingEmoji2"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:text="💪"
+                        android:textSize="32sp" />
+
+                    <View
+                        android:id="@+id/onboardingShadow2"
+                        android:layout_width="match_parent"
+                        android:layout_height="20dp"
+                        android:layout_gravity="top"
+                        android:background="@color/onboarding_shadow_overlay" />
+                </FrameLayout>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="Morning workout"
+                    android:textColor="@color/onboarding_text_primary"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/onboardingTaskItem3"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:background="@drawable/onboarding_task_card_completed_bg"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <FrameLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="16dp">
+
+                    <TextView
+                        android:id="@+id/onboardingEmoji3"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:text="☕"
+                        android:textSize="32sp" />
+                </FrameLayout>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="Coffee meeting"
+                    android:textColor="@color/onboarding_text_primary"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <!-- Task 3 - Fully Revealed -->
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

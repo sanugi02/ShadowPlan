@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- outer soft aura -->
+    <item>
+        <shape android:shape="oval">
+            <size android:width="280dp" android:height="280dp"/>
+            <gradient
+                android:type="radial"
+                android:gradientRadius="180dp"
+                android:centerColor="#3030D0FF"
+                android:endColor="@android:color/transparent"/>
+        </shape>
+    </item>
+
+    <!-- ring cyan -->
+    <item android:top="20dp" android:bottom="20dp" android:left="20dp" android:right="20dp">
+        <shape android:shape="oval">
+            <stroke android:width="2dp" android:color="@color/sp_accent_cyan"/>
+            <solid android:color="@android:color/transparent"/>
+        </shape>
+    </item>
+
+    <!-- ring magenta -->
+    <item android:top="44dp" android:bottom="44dp" android:left="44dp" android:right="44dp">
+        <shape android:shape="oval">
+            <stroke android:width="2dp" android:color="@color/sp_accent_magenta"/>
+            <solid android:color="@android:color/transparent"/>
+        </shape>
+    </item>
+
+    <!-- ring gold -->
+    <item android:top="68dp" android:bottom="68dp" android:left="68dp" android:right="68dp">
+        <shape android:shape="oval">
+            <stroke android:width="2dp" android:color="@color/sp_gold"/>
+            <solid android:color="@android:color/transparent"/>
+        </shape>
+    </item>
+</layer-list>

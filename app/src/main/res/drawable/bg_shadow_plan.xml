@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="@color/sp_bg_1"
+                android:centerColor="@color/sp_bg_2"
+                android:endColor="#0F3460"
+                android:angle="135"/>
+        </shape>
+    </item>
+
+    <!-- subtle stars dots -->
+    <item>
+        <shape android:shape="rectangle">
+            <size android:height="2dp"/>
+            <solid android:color="#10FFFFFF"/>
+        </shape>
+    </item>
+</layer-list>
